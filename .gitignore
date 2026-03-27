@@ -1,0 +1,50 @@
+﻿# Runtime / temporary
+backups/
+cache/
+tasks/
+projects/
+shell-snapshots/
+file-history/
+sessions/
+plans/
+paste-cache/
+plugins/
+ide/
+prompts.bak/
+
+# Backup copies
+*.bak/
+agents.bak/
+docs.bak/
+memory.bak/
+output-styles.bak/
+rules.bak/
+skills.bak/
+
+# Credentials & runtime state
+.credentials.json
+.mcp.json
+mcp-needs-auth-cache.json
+policy-limits.json
+*.jsonl
+*.log
+
+# Session flags
+.progress-detected
+.code-quality-injected
+.memory-index-reminded
+.promoted-rules-reminded
+.changelog-pending
+.unlock-reinsert-count
+pending-promotion.txt
+session-signals.jsonl
+
+# Temp files
+hgr-*.txt
+100
+
+keys/
+
+
+settings.json
+
